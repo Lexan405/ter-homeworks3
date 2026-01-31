@@ -1,0 +1,45 @@
+# Local .terraform directories and files
+**/.terraform/*
+.terraform*
+
+!.terraformrc
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# own secret vars store.
+personal.auto.tfvars
+
+# Terraform state files (СОДЕРЖАТ СЕКРЕТЫ И СОСТОЯНИЕ ИНФРАСТРУКТУРЫ!)
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform variables files (могут содержать секреты)
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+
+# Terraform provider cache
+.terraform/
+.terraform.lock.hcl
+
+# Service account keys (КРИТИЧЕСКИ ВАЖНО!)
+key.json
+*.key
+secrets/
+
+
+# SSH keys
+*.pem
+id_rsa
+id_rsa.pub
+*.ssh
+
+# Сгенерированные файлы
+inventory
+*.log
+*.tmp
+
